@@ -6,6 +6,7 @@
 1. JUnit 4
 2. REST Assured
 3. Allure
+4. @Data и @Accessors из библиотеки lombok
 
 Создание пользователя:
 - создать уникального пользователя;
